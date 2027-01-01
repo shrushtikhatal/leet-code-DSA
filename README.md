@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/shrushtikhatal/leet-code-DSA/tree/master/0001-two-sum) |
+| [0035-search-insert-position](https://github.com/shrushtikhatal/leet-code-DSA/tree/master/0035-search-insert-position) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shrushtikhatal/leet-code-DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/shrushtikhatal/leet-code-DSA/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 ## Hash Table
@@ -84,4 +85,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/shrushtikhatal/leet-code-DSA/tree/master/0301-remove-invalid-parentheses) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/shrushtikhatal/leet-code-DSA/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
